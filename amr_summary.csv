@@ -1,0 +1,35 @@
+Name,Element symbol,Element name,Type,Class,Subclass,Method,% Coverage of reference,% Identity to reference,Location
+S_maltophilia_K279a,aph(3')-IIc,aminoglycoside O-phosphotransferase APH(3')-IIc,AMR,AMINOGLYCOSIDE,KANAMYCIN,EXACTX,100.0,100.0,chromosome
+S_maltophilia_K279a,aph(6),APH(6) family putative aminoglycoside O-phosphotransferase,AMR,AMINOGLYCOSIDE,AMINOGLYCOSIDE,EXACTX,100.0,100.0,chromosome
+S_maltophilia_K279a,blaL1,L1 family subclass B3 metallo-beta-lactamase,AMR,BETA-LACTAM,CARBAPENEM,BLASTX,100.0,99.31,chromosome
+S_maltophilia_K279a,aac(6')-Iz,aminoglycoside N-acetyltransferase AAC(6')-Iz,AMR,AMINOGLYCOSIDE,TOBRAMYCIN,EXACTX,100.0,100.0,chromosome
+S_maltophilia_K279a,blaL2,L2 family extended-spectrum class A beta-lactamase,AMR,BETA-LACTAM,CEPHALOSPORIN,BLASTX,100.0,99.34,chromosome
+P_aeruginosa_PAO1,catB7,type B-4 chloramphenicol O-acetyltransferase CatB7,AMR,PHENICOL,CHLORAMPHENICOL,EXACTX,100.0,100.0,chromosome
+P_aeruginosa_PAO1,fosA,FosA family fosfomycin resistance glutathione transferase,AMR,FOSFOMYCIN,FOSFOMYCIN,EXACTX,100.0,100.0,chromosome
+P_aeruginosa_PAO1,blaPDC-1,cephalosporin-hydrolyzing class C beta-lactamase PDC-1,AMR,BETA-LACTAM,CEPHALOSPORIN,ALLELEX,100.0,100.0,chromosome
+P_aeruginosa_PAO1,aph(3')-IIb,aminoglycoside O-phosphotransferase APH(3')-IIb,AMR,AMINOGLYCOSIDE,KANAMYCIN,EXACTX,100.0,100.0,chromosome
+P_aeruginosa_PAO1,blaOXA-50,oxacillin-hydrolyzing class D beta-lactamase OXA-50,AMR,BETA-LACTAM,BETA-LACTAM,ALLELEX,100.0,100.0,chromosome
+K_pneumoniae_HS11286,blaCTX-M-14,extended-spectrum class A beta-lactamase CTX-M-14,AMR,BETA-LACTAM,CEPHALOSPORIN,ALLELEX,100.0,100.0,plasmid
+K_pneumoniae_HS11286,dfrA50,trimethoprim-resistant dihydrofolate reductase DfrA50,AMR,TRIMETHOPRIM,TRIMETHOPRIM,BLASTX,100.0,98.1,plasmid
+K_pneumoniae_HS11286,blaTEM-1,broad-spectrum class A beta-lactamase TEM-1,AMR,BETA-LACTAM,BETA-LACTAM,ALLELEX,100.0,100.0,plasmid
+K_pneumoniae_HS11286,rmtB1,16S rRNA (guanine(1405)-N(7))-methyltransferase RmtB1,AMR,AMINOGLYCOSIDE,AMINOGLYCOSIDE,ALLELEX,100.0,100.0,plasmid
+K_pneumoniae_HS11286,tet(G),tetracycline efflux MFS transporter Tet(G),AMR,TETRACYCLINE,TETRACYCLINE,EXACTX,100.0,100.0,plasmid
+K_pneumoniae_HS11286,floR2,chloramphenicol/florfenicol efflux MFS transporter FloR2,AMR,PHENICOL,CHLORAMPHENICOL/FLORFENICOL,EXACTX,100.0,100.0,plasmid
+K_pneumoniae_HS11286,sul1,sulfonamide-resistant dihydropteroate synthase Sul1,AMR,SULFONAMIDE,SULFONAMIDE,PARTIALX,64.0,100.0,plasmid
+K_pneumoniae_HS11286,qacEdelta1,quaternary ammonium compound efflux SMR transporter QacE delta 1,STRESS,QUATERNARY AMMONIUM,QUATERNARY AMMONIUM,ALLELEX,100.0,100.0,plasmid
+K_pneumoniae_HS11286,aadA2,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA2,AMR,AMINOGLYCOSIDE,STREPTOMYCIN,EXACTX,100.0,100.0,plasmid
+K_pneumoniae_HS11286,dfrA12,trimethoprim-resistant dihydrofolate reductase DfrA12,AMR,TRIMETHOPRIM,TRIMETHOPRIM,PARTIALX,86.67,97.2,plasmid
+K_pneumoniae_HS11286,aac(3)-IId,aminoglycoside N-acetyltransferase AAC(3)-IId,AMR,AMINOGLYCOSIDE,GENTAMICIN,PARTIALX,81.12,100.0,plasmid
+K_pneumoniae_HS11286,blaTEM-1,broad-spectrum class A beta-lactamase TEM-1,AMR,BETA-LACTAM,BETA-LACTAM,ALLELEX,100.0,100.0,plasmid
+K_pneumoniae_HS11286,aph(6)-Id,aminoglycoside O-phosphotransferase APH(6)-Id,AMR,AMINOGLYCOSIDE,STREPTOMYCIN,EXACTX,100.0,100.0,plasmid
+K_pneumoniae_HS11286,aph(3'')-Ib,aminoglycoside O-phosphotransferase APH(3'')-Ib,AMR,AMINOGLYCOSIDE,STREPTOMYCIN,EXACTX,100.0,100.0,plasmid
+K_pneumoniae_HS11286,sul2,sulfonamide-resistant dihydropteroate synthase Sul2,AMR,SULFONAMIDE,SULFONAMIDE,EXACTX,100.0,100.0,plasmid
+K_pneumoniae_HS11286,blaCTX-M-14,extended-spectrum class A beta-lactamase CTX-M-14,AMR,BETA-LACTAM,CEPHALOSPORIN,ALLELEX,100.0,100.0,plasmid
+K_pneumoniae_HS11286,fosA,FosA5 family fosfomycin resistance glutathione transferase,AMR,FOSFOMYCIN,FOSFOMYCIN,BLASTX,100.0,98.56,chromosome
+K_pneumoniae_HS11286,ompK35_G134AfsTer11,Klebsiella pneumoniae carbapenem resistant OmpK35,AMR,BETA-LACTAM,CARBAPENEM,POINTX,100.0,100.0,chromosome
+K_pneumoniae_HS11286,blaSHV-11,broad-spectrum class A beta-lactamase SHV-11,AMR,BETA-LACTAM,BETA-LACTAM,ALLELEX,100.0,100.0,chromosome
+K_pneumoniae_HS11286,cirA_N467MfsTer15,Klebsiella pneumoniae cefiderocol resistant CirA,AMR,BETA-LACTAM,CEFIDEROCOL,POINTX,100.0,99.85,chromosome
+K_pneumoniae_HS11286,gyrA_S83I,Klebsiella pneumoniae quinolone resistant GyrA,AMR,QUINOLONE,QUINOLONE,POINTX,100.0,99.77,chromosome
+K_pneumoniae_HS11286,parC_S80I,Klebsiella pneumoniae quinolone resistant ParC,AMR,QUINOLONE,QUINOLONE,POINTX,98.84,99.41,chromosome
+K_pneumoniae_HS11286,blaKPC-2,carbapenem-hydrolyzing class A beta-lactamase KPC-2,AMR,BETA-LACTAM,CARBAPENEM,ALLELEX,100.0,100.0,plasmid
+K_pneumoniae_HS11286,blaTEM-1,broad-spectrum class A beta-lactamase TEM-1,AMR,BETA-LACTAM,BETA-LACTAM,ALLELEX,100.0,100.0,plasmid
